@@ -11,8 +11,10 @@
 **kernoid** is one self-hostable system for an organisation's core: an account is created once and is at the same
 time the mailbox, the login for single sign-on and the owner of files. Free software in Rust – everything included.
 
-> **Status:** 0.1, a pre-release for trying out and testing – identity and single sign-on, mail, calendars and
-> contacts, files, a web app and a terminal app; not ready for production yet. Start with the
+> **Status:** pre-releases (0.x) for trying out and testing – identity and single sign-on, mail with end-to-end
+> encryption, calendars and contacts, files, the first modules, a web app and a terminal app, and the app for desktop
+> and mobile as an unsigned preview; not ready for production yet. What each release brings is in the
+> [changelog](https://github.com/kernoid/kernoid/blob/main/CHANGELOG.md). Start with the
 > [documentation](https://kernoid.dev) or the [whitepaper](https://github.com/kernoid/whitepaper).
 
 ### What it is
@@ -53,7 +55,7 @@ kernel and monoid make kernoid.
 | Repository | What |
 |---|---|
 | [kernoid](https://github.com/kernoid/kernoid) | the server, the web app, the terminal app, the SDKs and the documentation ([kernoid.dev](https://kernoid.dev)) |
-| [apps](https://github.com/kernoid/apps) | the app for desktop and mobile (Flutter, MIT) – a first prototype |
+| [apps](https://github.com/kernoid/apps) | the app for desktop and mobile (Flutter, MIT) – an unsigned preview with each release |
 | [whitepaper](https://github.com/kernoid/whitepaper) | the whitepaper – Markdown, set to PDF with Typst |
 | [brand](https://github.com/kernoid/brand) | the brand kit – mark, wordmark, icons, colours |
 | [website](https://github.com/kernoid/website) | the landing page ([kernoid.org](https://kernoid.org)) |
