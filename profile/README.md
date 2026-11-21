@@ -23,12 +23,14 @@ time the mailbox, the login for single sign-on and the owner of files. Free soft
 - **One administration** – users, groups, domains, roles and policies in one place, one interface, one API.
 - **One operation** – one container image on Docker or Kubernetes, with PostgreSQL and S3-compatible storage.
 - **Open standards** – SMTP, IMAP, JMAP, CalDAV, CardDAV, WebDAV; OpenID Connect, OAuth 2.0, SAML 2.0, SCIM 2.0, LDAP.
-- **Built on proven work** – AGPL code from [Stalwart](https://github.com/stalwartlabs/stalwart), concepts from
-  [Zitadel](https://github.com/zitadel/zitadel), credited in every file.
+- **Its own code** – learned from [Stalwart](https://github.com/stalwartlabs/stalwart) and
+  [Zitadel](https://github.com/zitadel/zitadel); every line written from the RFCs, the building blocks on
+  [crates.io](https://crates.io/crates/kernoid-server).
 
 ### Same rules as falkOSS
 
-- **Free licences** – the server under the AGPL-3.0, first-party apps under MIT.
+- **Free licences** – the server, the web app and the terminal app under the AGPL-3.0; the app for desktop and mobile
+  and its kit under MIT.
 - **Everything included** – one edition, every feature free; no paid tiers, nothing held back.
 - **No telemetry** – nothing phones home.
 - **In the open** – issues, plans, reviews and decisions happen in public.
