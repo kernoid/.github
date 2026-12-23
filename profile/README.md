@@ -67,4 +67,4 @@ kernel and monoid make kernoid.
 
 Open an issue or a pull request in the repository you care about – contributions are accepted under the
 [Developer Certificate of Origin](https://developercertificate.org). For anything else:
-[falkoss.org](https://falkoss.org) · [support@falkoss.org](mailto:support@falkoss.org)
+[falkoss.org](https://falkoss.org) · [support@kernoid.org](mailto:support@kernoid.org)

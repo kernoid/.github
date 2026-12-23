@@ -5,6 +5,6 @@ we want a community free of harassment, where people of every background are wel
 look after each other. It applies in all of kernoid's spaces – the repositories, issues, discussions and events –
 and where someone represents the project.
 
-Report behaviour that breaks it to the maintainers at [support@falkoss.org](mailto:support@falkoss.org) or through a
+Report behaviour that breaks it to the maintainers at [support@kernoid.org](mailto:support@kernoid.org) or through a
 private report in the repository's *Security* tab. Reports are handled confidentially; the maintainers decide on
 consequences as the Covenant's enforcement guidelines describe.
