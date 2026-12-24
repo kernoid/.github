@@ -12,16 +12,17 @@
 time the mailbox, the login for single sign-on and the owner of files. Free software in Rust – everything included.
 
 > **Status:** pre-releases (0.x) for trying out and testing – identity and single sign-on, mail with end-to-end
-> encryption, calendars and contacts, files, the first modules, a web app and a terminal app, and the app for desktop
-> and mobile as an unsigned preview; not ready for production yet. What each release brings is in the
-> [changelog](https://github.com/kernoid/kernoid/blob/main/CHANGELOG.md). Start with the
+> encryption, calendars, tasks and contacts, files, the first modules, a web app and a terminal app, SDKs for one's own
+> apps, and the app for desktop and mobile as an unsigned preview; not ready for production yet. What each release
+> brings is in the [changelog](https://github.com/kernoid/kernoid/blob/main/CHANGELOG.md). Start with the
 > [documentation](https://kernoid.dev) or the [whitepaper](https://github.com/kernoid/whitepaper).
 
 ### What it is
 
 - **One identity** – mailbox, login and file owner are the same object; leaving ends access everywhere in one step.
 - **One administration** – users, groups, domains, roles and policies in one place, one interface, one API.
-- **One operation** – one container image on Docker or Kubernetes, with PostgreSQL and S3-compatible storage.
+- **One operation** – one container image on Docker or Kubernetes, with PostgreSQL, and S3-compatible
+  storage or a folder for mail and files.
 - **Open standards** – SMTP, IMAP, JMAP, CalDAV, CardDAV, WebDAV; OpenID Connect, OAuth 2.0, SAML 2.0, SCIM 2.0, LDAP.
 - **Its own code** – learned from [Stalwart](https://github.com/stalwartlabs/stalwart) and
   [Zitadel](https://github.com/zitadel/zitadel); every line written from the RFCs, the building blocks on
